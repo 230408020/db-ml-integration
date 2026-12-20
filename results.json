@@ -1,0 +1,11 @@
+{
+"query_ms": 3.52,
+"rows": 569,
+"models": {
+"LogisticRegression": {"accuracy": 0.9825, "precision": 0.9861, "recall": 0.9861, "f1": 0.9861, "confusion": [[41, 1], [1, 71]]},
+"RandomForest": {"accuracy": 0.9561, "precision": 0.9589, "recall": 0.9722, "f1": 0.9655, "confusion": [[39, 3], [2, 70]]}
+},
+"array_ms": 2.75,
+"jsonb_ms": 2.33,
+"db_summary": [["LogisticRegression", 114, 112], ["RandomForest", 114, 109]]
+}
